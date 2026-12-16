@@ -24,6 +24,6 @@ A third-person 3D platformer / obstacle course game in Unreal Engine 5.6. Player
 
 ## Build & Run
 Open `ObstacleAssault.uproject` in Unreal Engine 5.6, or build via CLI:
-```powershell
-& "E:\Yash\Unreal\Engine\UE_5.6\Engine\Build\BatchFiles\Build.bat" ObstacleAssaultEditor Win64 Development -Project="E:\Yash\Unreal\Projects\ObstacleAssault_Complete\ObstacleAssault.uproject" -WaitMutex -NoHotReload
+```bash
+"<UE_5.6_PATH>/Engine/Build/BatchFiles/Build.bat" ObstacleAssaultEditor Win64 Development -Project="<REPO_PATH>/ObstacleAssault.uproject" -WaitMutex -NoHotReload
 ```
